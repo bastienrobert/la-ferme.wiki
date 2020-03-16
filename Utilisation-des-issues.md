@@ -1,10 +1,10 @@
+[bastienrobert/la-ferme/issues](https://github.com/bastienrobert/la-ferme/issues)
+
 ## Lexique
 
 - **Repository** (ou repo): contient tout le code et le versionne : il est toujours possible de consulter l'historique d'un fichier pour consulter les modifications qui ont été apportées. Sur Github, les issues et les projects y sont directement rattaché.
 - **Issue** : ticket.
 - **Project** : outil de gestion de projet automatisé, en Kanban.
-
-[bastienrobert/la-ferme/issues](https://github.com/bastienrobert/la-ferme/issues)
 
 ## Pourquoi ?
 
