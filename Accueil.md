@@ -1,1 +1,0 @@
-Base de connaissance et organisation.
