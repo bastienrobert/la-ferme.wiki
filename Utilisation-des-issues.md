@@ -1,24 +1,22 @@
-# Tickets
-
 ## Lexique
 
 - **Repository** (ou repo): contient tout le code et le versionne : il est toujours possible de consulter l'historique d'un fichier pour consulter les modifications qui ont été apportées. Sur Github, les issues et les projects y sont directement rattaché.
 - **Issue** : ticket.
 - **Project** : outil de gestion de projet automatisé, en Kanban.
 
-[bastienrobert/la-ferme](https://github.com/bastienrobert/la-ferme)
+[bastienrobert/la-ferme/issues](https://github.com/bastienrobert/la-ferme/issues)
 
-### Pourquoi ?
+## Pourquoi ?
 
 Pour écrire une nouvelle fonctionnalité ou pour corriger un bug. Un ticket permet de lancer une discussion et de suivre son évolution facilement.
 
-### Comment ?
+## Comment ?
 
 Pour rajouter un ticket, il suffit d'aller dans l'onglet "issues" sur le repo. 
 
 Les issues doivent être écrites en Français.
 
-### Être pertinent
+## Être pertinent
 
 - Écrire un titre clair qui permette d’identifier rapidement le problème
 - Écrire une description la plus détaillée possible, qui donne le contexte et décrit bien le problème. Dans l’idéal, il faudrait renseigner (quand c’est pertinent) :
@@ -36,7 +34,7 @@ Les issues doivent être écrites en Français.
     - Le project concerné (Bug report si c'est un bug)
     - Le milestone (sprint)
 
-### Liste des labels
+## Liste des labels
 
 **Labels communs**
 
