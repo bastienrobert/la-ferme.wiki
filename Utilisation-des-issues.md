@@ -1,0 +1,55 @@
+# Tickets
+
+## Lexique
+
+- **Repository** (ou repo): contient tout le code et le versionne : il est toujours possible de consulter l'historique d'un fichier pour consulter les modifications qui ont été apportées. Sur Github, les issues et les projects y sont directement rattaché.
+- **Issue** : ticket.
+- **Project** : outil de gestion de projet automatisé, en Kanban.
+
+[bastienrobert/la-ferme](https://github.com/bastienrobert/la-ferme)
+
+### Pourquoi ?
+
+Pour écrire une nouvelle fonctionnalité ou pour corriger un bug. Un ticket permet de lancer une discussion et de suivre son évolution facilement.
+
+### Comment ?
+
+Pour rajouter un ticket, il suffit d'aller dans l'onglet "issues" sur le repo. 
+
+Les issues doivent être écrites en Français.
+
+### Être pertinent
+
+- Écrire un titre clair qui permette d’identifier rapidement le problème
+- Écrire une description la plus détaillée possible, qui donne le contexte et décrit bien le problème. Dans l’idéal, il faudrait renseigner (quand c’est pertinent) :
+    - le nom et la version du navigateur utilisé ou du téléphone et de la version de son OS
+    - l’intention initiale
+    - ce que vous avez fait (les étapes permettant de reproduire le problème)
+    - le résultat obtenu
+    - le résultat qui était attendu
+    - une ou plusieurs captures d’écran qui illustrent le problème
+- Dans la cas d’une nouvelle feature, préciser le raisonnement si besoin
+- Ne pas faire d’issues “fourre-tout” qui contiennent plusieurs problèmes : faire une issue par problème
+- Noter, si besoin, dans la colonne de droite :
+    - La ou les personnes concernés par le ticket (ils seront notifiés par mail)
+    - Les labels (cf. Liste des labels)
+    - Le project concerné (Bug report si c'est un bug)
+    - Le milestone (sprint)
+
+### Liste des labels
+
+**Labels communs**
+
+- **[Design](https://github.com/bastienrobert/la-ferme/labels/design)** : Problème qui ne concerne pas une fonctionnalité mais du layout
+- **[Critic](https://github.com/bastienrobert/la-ferme/labels/critic)** : Bug urgent à traiter en priorité
+- **[Bug](https://github.com/bastienrobert/la-ferme/labels/bug)** : Bug à traiter
+- **[Duplicate](https://github.com/bastienrobert/la-ferme/labels/duplicate)** : Une autre issue à ce sujet existe déjà (penser à référencer l'issue en question en commentaire avant de la fermer)
+- **[Feature](https://github.com/bastienrobert/la-ferme/labels/feature)** : Nouvelle fonctionnalité
+- **[Invalid](https://github.com/bastienrobert/la-ferme/labels/invalid)** : Ticket non viable en l'état
+- **[Question](https://github.com/bastienrobert/la-ferme/labels/question)** : Plus d'informations demandées
+- **[Wontfix](https://github.com/bastienrobert/la-ferme/labels/wontfix)** : Ne sera pas traité
+
+**Labels développeurs**
+
+- **[Documentation](https://github.com/bastienrobert/la-ferme/labels/documentation)** : Documentation manquante ou incomplète
+- **[Test](https://github.com/bastienrobert/la-ferme/labels/test)** : Les tests unitaires/fonctionnels sont manquants
