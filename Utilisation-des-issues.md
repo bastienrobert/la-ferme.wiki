@@ -16,6 +16,12 @@ Pour rajouter un ticket, il suffit d'aller dans l'onglet "issues" sur le repo.
 
 Les issues doivent être écrites en Français.
 
+## Le markdown
+
+Le langage utilisé pour écrire une issue s'appelle le Markdown. Il sert uniquement à formatter du texte et est très simple à appréhender. Une [cheat-sheet](https://devhints.io/markdown) explique les différents caractères simples qui permettront d'ajouter des titres, de mettre en gras ou encore d'insérer des liens. 
+
+Pour ajouter une image sur Github, il suffit de la glisser dans la zone de texte.
+
 ## Être pertinent
 
 - Écrire un titre clair qui permette d’identifier rapidement le problème
