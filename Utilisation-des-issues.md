@@ -47,6 +47,7 @@ Pour ajouter une image sur Github, il suffit de la glisser dans la zone de texte
 - **[Design](https://github.com/bastienrobert/la-ferme/labels/design)** : Problème qui ne concerne pas une fonctionnalité mais du layout
 - **[Critic](https://github.com/bastienrobert/la-ferme/labels/critic)** : Bug urgent à traiter en priorité
 - **[Bug](https://github.com/bastienrobert/la-ferme/labels/bug)** : Bug à traiter
+- **[Accessibility](https://github.com/bastienrobert/la-ferme/labels/accessibility)** : Concerne l'accessibilité
 - **[Duplicate](https://github.com/bastienrobert/la-ferme/labels/duplicate)** : Une autre issue à ce sujet existe déjà (penser à référencer l'issue en question en commentaire avant de la fermer)
 - **[Feature](https://github.com/bastienrobert/la-ferme/labels/feature)** : Nouvelle fonctionnalité
 - **[Invalid](https://github.com/bastienrobert/la-ferme/labels/invalid)** : Ticket non viable en l'état
@@ -57,3 +58,4 @@ Pour ajouter une image sur Github, il suffit de la glisser dans la zone de texte
 
 - **[Documentation](https://github.com/bastienrobert/la-ferme/labels/documentation)** : Documentation manquante ou incomplète
 - **[Test](https://github.com/bastienrobert/la-ferme/labels/test)** : Les tests unitaires/fonctionnels sont manquants
+- **[Chore](https://github.com/bastienrobert/la-ferme/labels/chore)** : A propos de l'architecture de l'application ou des environnements. Ne concerne pas de code utile en prod
