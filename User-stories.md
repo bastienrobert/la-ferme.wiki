@@ -8,7 +8,17 @@ Une User Story contient en général 3 informations :
 
 En tant que __qui__, je veux __quoi__ afin de __pourquoi__
 
-eg. En tant qu'utilisateur, je veux pouvoir me connecter au serveur afin de rejoindre une partie.
-eg. En tant que designer, je veux accéder à un CMS afin de modifier le contenu.
+**eg.** En tant qu'utilisateur, je veux pouvoir me connecter au serveur afin de rejoindre une partie.
+
+**eg.** En tant que designer, je veux accéder à un CMS afin de modifier le contenu.
 
 La rédaction de ces stories reste cependant relativement libres. Pas la peine de chercher comment les écrire pendant deux heures, le mieux est d'aller directement au plus simple.
+
+## Créer une issue de feature
+
+Lire d'abord [cette page](bastienrobert/la-ferme/wiki/Utilisation-des-issues).
+
+Après avoir cliqué sur le bouton "New issue", il vous suffit de sélectionner le template "Feature request". 
+
+La user story doit être dans le titre. Le corps du ticket ne sert qu'aux informations additionnelles et est totalement dispensable.
+
