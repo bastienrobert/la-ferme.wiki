@@ -42,6 +42,13 @@ Pour ajouter une image sur Github, il suffit de la glisser dans la zone de texte
 
 ## Liste des labels
 
+**Labels indispensables**
+
+Pour chaque nouvelle issue, merci de préciser :
+
+- **[package:*](https://github.com/bastienrobert/la-ferme/labels)** : Le paquet concerné (mobile, serveur ou composant)
+- **[priority:*](https://github.com/bastienrobert/la-ferme/labels)** : La priorisation du ticket (low, medium ou high)
+
 **Labels communs**
 
 - **[Design](https://github.com/bastienrobert/la-ferme/labels/design)** : Problème qui ne concerne pas une fonctionnalité mais du layout
